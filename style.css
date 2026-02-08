@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #fcddec;
+    color: rgb(255, 0, 119);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "DM Mono", monospace;
+}
+
+img{
+    width: 200px;
+    height: auto;
+    margin-bottom: 20px;
+    animation: bounce 3s linear -2s infinite alternate;
+}
+
+.container{
+    text-align: center;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.typing-container {
+  font-size: 1.5rem;
+  transition: opacity 1s ease-out; /* Smoothly fade over 1 second */
+  opacity: 1;
+  text-align: center;
+}
+
+.fade-out{
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* #typing-text {
+  color: #00d4ff; A nice cyan for the dynamic text
+} */
+
+.cursor {
+  font-weight: thin;
+  color: white;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-40px); }
+    100% { transform: translateY(0); }
+}
+
+#question {
+  font-size: 3rem;
+  font-family: "Imperial Script", cursive;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#question-buttons {
+  position: relative;
+  width: 350px;
+  height: 80px;
+  margin: 0 auto;
+}
+#question-buttons button{
+  background-color: white;
+  color: #ff2950;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 65px;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+#question-buttons button:nth-of-type(1) {
+  background-color: #f6339a;
+  color: white;
+  border: 5px solid #fccee8;
+}
+
+body {
+  margin: 0;
+  overflow: hidden; /* Prevents scrollbars from the floating hearts */
+}
+
+.heart {
+  position: absolute;
+  bottom: -50px; /* Start below the screen */
+  font-size: 24px;
+  user-select: none;
+  pointer-events: none; /* So they don't block clicks */
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh) translateX(20px); /* Move up and slightly right */
+    opacity: 0;
+  }
+}
+
+.container{
+  max-width: 320px;
+}
+
+.confetti {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  border-radius: 50%;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
